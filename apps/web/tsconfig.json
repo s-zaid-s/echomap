@@ -1,0 +1,13 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": { "jsx": "react-jsx", "rootDir": "src", "outDir": "dist" },
+  "references": [
+    { "path": "../../packages/core" },
+    { "path": "../../packages/ports" },
+    { "path": "../../packages/audio-engine" },
+    { "path": "../../packages/storage-offline" },
+    { "path": "../../packages/client" },
+    { "path": "../../packages/ui-components" }
+  ],
+  "include": ["src"]
+}

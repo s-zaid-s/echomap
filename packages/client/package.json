@@ -1,0 +1,16 @@
+{
+  "name": "@echomap/client",
+  "version": "0.2.0",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "dependencies": {
+    "@echomap/core": "*",
+    "@echomap/ports": "*",
+    "@echomap/geo-engine": "*",
+    "@echomap/quest-engine": "*",
+    "@echomap/storage-offline": "*",
+    "@echomap/domain-services": "*"
+  },
+  "scripts": { "build": "tsc -b" }
+}

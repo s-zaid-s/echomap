@@ -1,0 +1,16 @@
+{
+  "files": [],
+  "references": [
+    { "path": "packages/core" },
+    { "path": "packages/ports" },
+    { "path": "packages/geo-engine" },
+    { "path": "packages/audio-engine" },
+    { "path": "packages/quest-engine" },
+    { "path": "packages/storage-offline" },
+    { "path": "packages/domain-services" },
+    { "path": "packages/client" },
+    { "path": "packages/ui-components" },
+    { "path": "apps/api" },
+    { "path": "apps/web" }
+  ]
+}

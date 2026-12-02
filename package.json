@@ -1,0 +1,26 @@
+{
+  "name": "echomap-monorepo",
+  "version": "0.2.0",
+  "private": true,
+  "description": "TypeScript/React full-stack monorepo for location-pinned voicenotes, audio quests, and anonymous abroad drops — 100% testable offline.",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces --if-present",
+    "typecheck": "tsc -b",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "dev:web": "npm run dev --workspace=@echomap/web",
+    "dev:api": "npm run dev --workspace=@echomap/api",
+    "lint": "eslint packages apps --ext .ts,.tsx"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^18.3.0",
+    "@types/react-dom": "^18.3.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "@echomap/ui-components",
+  "version": "0.2.0",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "dependencies": { "@echomap/core": "*" },
+  "peerDependencies": { "react": "^18.3.0" },
+  "scripts": { "build": "tsc -b" }
+}

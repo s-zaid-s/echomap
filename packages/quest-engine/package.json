@@ -1,0 +1,9 @@
+{
+  "name": "@echomap/quest-engine",
+  "version": "0.2.0",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "dependencies": { "@echomap/core": "*", "@echomap/ports": "*" },
+  "scripts": { "build": "tsc -b" }
+}
